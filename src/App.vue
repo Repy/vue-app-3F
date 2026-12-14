@@ -1,9 +1,11 @@
 <script setup lang="ts">
-import PhotoPage from './PhotoPage.vue'
-import UserPage from './UserPage.vue'
 
 </script>
 
 <template>
-  <UserPage />
+  <nav>
+    <RouterLink to="/">Go to UserPage</RouterLink>
+    <RouterLink to="/photos">Go to PhotoPage</RouterLink>
+  </nav>
+  <RouterView />
 </template>
